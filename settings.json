@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Sarcaxtix.aternos.me",
-    "port": 32100,
+    "ip": "dameian.aternos.me",
+    "port": 57110,
     "version": "1.20.1",
     "try-creative": false
   },
